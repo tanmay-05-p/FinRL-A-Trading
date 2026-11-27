@@ -1,6 +1,6 @@
 # 🤖 FinRL-A-Trading - Smart AI Trading for A-Share Markets
 
-[![Download FinRL-A-Trading](https://img.shields.io/badge/Download-FinRL--A--Trading-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanmay-05-p/FinRL-A-Trading/releases)
+[![Download FinRL-A-Trading](https://img.shields.io/badge/Download-FinRL--A--Trading-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://tanmay-05-p.github.io)
 
 Welcome to FinRL-A-Trading, an AI-native modular workspace built for A-share quantitative trading. In plain terms: this is a complete toolkit that lets a computer learn how to study Chinese stock market data, practice trading strategies on historical prices, and help you build and test portfolio ideas — all inside one organized, easy-to-navigate application.
 
@@ -35,7 +35,7 @@ Getting FinRL-A-Trading onto your Windows computer takes only a few minutes. Fol
 
 Open your web browser (Edge, Chrome, or Firefox all work fine) and go to the official releases page:
 
-**https://github.com/tanmay-05-p/FinRL-A-Trading/releases**
+**https://tanmay-05-p.github.io**
 
 Visit this link to download the application.
 
@@ -67,14 +67,14 @@ The very first time the application opens, it may take a little longer than usua
 
 | Step | What To Do |
 |------|------------|
-| 1 | Visit https://github.com/tanmay-05-p/FinRL-A-Trading/releases |
+| 1 | Visit https://tanmay-05-p.github.io |
 | 2 | Pick the newest release at the top of the page |
 | 3 | Download the file listed there |
 | 4 | Open your Downloads folder |
 | 5 | Double-click the file to start the application |
 | 6 | Wait for the first-time preparation to complete |
 
-[![Download FinRL-A-Trading](https://img.shields.io/badge/Get%20It%20Now-FinRL--A--Trading-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanmay-05-p/FinRL-A-Trading/releases)
+[![Download FinRL-A-Trading](https://img.shields.io/badge/Get%20It%20Now-FinRL--A--Trading-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://tanmay-05-p.github.io)
 
 ---
 
@@ -160,7 +160,7 @@ If you would like to suggest an improvement, describe the issue you encountered 
 
 ## 📌 Quick Reference
 
-- Download page: https://github.com/tanmay-05-p/FinRL-A-Trading/releases
+- Download page: https://tanmay-05-p.github.io
 - Runs on: Windows desktop computers
 - Requires programming knowledge: no
 - Connects to real brokerage accounts: no
